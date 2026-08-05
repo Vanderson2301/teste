@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <!-- <link rel="stylesheet" href="styles.css" /> -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 font-sans min-h-screen flex flex-col justify-between text-slate-700">
+    <header class="mx-auto mt-6 w-[90%] max-w-6xl bg-slate-800 text-white rounded-lg px-4 py-4 flex flex-row justify-between items-center shadow-md">
+        <h1 class="text-sm sm:text-lg font-semibold tracking-wide truncate mr-2">Willams Silva, Desenvolvedor Web</h1>
+        <nav class="flex flex-row gap-3 sm:gap-6 font-medium text-xs sm:text-base whitespace-nowrap">
+            <ul>
+                <li><a href="#home" class="hover:text-slate-300 transition-colors">Home</a></li>
+                <li><a href="#sobre" class="hover:text-slate-300 transition-colors">Sobre</a></li>
+                <li><a href="#projetos" class="hover:text-slate-300 transition-colors">Projetos</a></li>
+                <li><a href="#contato" class="hover:text-slate-300 transition-colors">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="mx-auto my-8 w-[90%] max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-6 items-start flex-grow">
+
+    <section class="bg-white p-8 rounded-xl shadow-sm border border-slate-200/60 min-h-[550px]">
+        <h2 class="text-xl text-slate-800 pb-2 border-b-2 border-sky-500 font-medium inline-block mb-4">Sobre Mim</h2>
+        <p class="leading-relaxed text-slate-600 mb-6 text-sm">Sou um desenvolvedor web apaixonado por criar experiências digitais
+           incríveis. Com experiência em HTML, CSS e JavaScript, 
+           estou sempre buscando aprender novas tecnologias e aprimorar
+           minhas habilidades.</p>
+
+        <article id="projetos">
+            <h2 class="text-lg text-slate-800 font-medium mb-4">Projetos</h2>
+            <ul>
+                <li><strong>Projeto 1:</strong> Site de Portfólio Pessoal...</li>
+                <li><strong>Projeto 2:</strong> Aplicação de Tarefas...</li>
+                <li><strong>Projeto 3:</strong> Blog Pessoal...</li>
+            </ul> 
+        </article> 
+    </section>
+
+    <section class="bg-white p-8 rounded-xl shadow-sm border border-slate-200/60 min-h-[550px] flex flex-col">
+        <h2 class="text-xl text-slate-800 pb-2 border-b-2 border-sky-500 font-medium block mb-4 w-full">Contato</h2>
+        <h3 class="text-sm text-slate-600 mb-4">Preencha o formulário abaixo:</h3>
+            <form id="form" class="space-y-4 flex-grow flex flex-col">
+            <div>
+                <label class="block font-bold text-slate-800 text-sm mb-1">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite o seu nome:" class="w-full bg-slate-50 border border-slate-100 rounded p-2.5 text-sm text-slate-500 focus:outline-none focus:border-sky-400" />
+            </div>
+            <div class="flex-grow flex flex-col">
+                <label class="block font-bold text-slate-800 text-sm mb-1">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Digite a sua mensagem:" placeholder="Digite a sua mensagem:" class="w-full bg-slate-50 border border-slate-100 rounded p-2.5 text-sm text-slate-500 focus:outline-none focus:border-sky-400 resize-none flex-grow min-h-[150px]"></textarea>
+            </div>    
+                <button type="submit" class="w-full py-2.5 text-slate-700 font-medium text-sm hover:bg-slate-100 transition-colors mt-auto">Enviar</button>
+                <button type="reset" id="btn-reset" class="w-full py-2 text-slate-400 font-normal text-xs hover:text-slate-600 transition-colors border border-dashed border-slate-200 rounded">
+                    Limpar Formulário
+                </button>
+            </form>
+
+            <div id="resultado" class="mt-5 font-bold"></div>
+    </section>
+
+    </main>
+
+    <section class="w-full flex flex-col items-center justify-center mt-12 mb-16 px-4">
+    
+        <div id="github-card" class="w-full max-w-4xl text-center">
+            <p class="text-slate-400 text-sm animate-pulse">Carregando perfil...</p>
+        </div>
+
+    </section>
+
+    <footer class="w-full bg-slate-800 text-white text-center py-4 text-sm tracking-wide shadow-inner">
+        <p>&copy; 2026 Willams Silva. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="./scripts.js"></script>
+    <script src="./apigithub.js"></script>
+</body>
+</html>
